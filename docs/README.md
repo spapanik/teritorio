@@ -35,7 +35,7 @@ dominated by political decisions, making semantic versioning largely irrelevant.
 [licence_url]: https://teritorio.readthedocs.io/en/stable/LICENSE/
 [codecov_badge]: https://codecov.io/github/spapanik/teritorio/graph/badge.svg?token=Q20F84BW72
 [codecov_url]: https://codecov.io/github/spapanik/teritorio
-[readthedocs_badge]: https://readthedocs.org/projects/teritorio/badge/?version=latest
+[readthedocs_badge]: https://app.readthedocs.org/projects/teritorio/badge/?version=latest
 [readthedocs_url]: https://teritorio.readthedocs.io/en/latest/
 [pypi_badge]: https://img.shields.io/pypi/v/teritorio
 [pypi_url]: https://pypi.org/project/teritorio
