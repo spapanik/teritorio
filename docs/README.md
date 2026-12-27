@@ -1,4 +1,4 @@
-# teritorio: ISO codes for countries and currencies
+# teritorio — ISO codes for countries, currencies and languages
 
 [![build][build_badge]][build_url]
 [![lint][lint_badge]][lint_url]
@@ -11,9 +11,16 @@
 [![build automation: yam][yam_badge]][yam_url]
 [![Lint: ruff][ruff_badge]][ruff_url]
 
-`teritorio` two iterable singletons that `Countries` and `Currencies`,
-that contain all the relevant ISO information about countries and
-currencies, respectively.
+Use `Countries`, `Currencies` and `Languages` to look up ISO codes or iterate
+over the bundled data offline.
+
+```python
+from teritorio import Countries, Currencies, Languages
+
+assert Countries().DEU.alpha_2_code == "DE"
+assert Currencies().EUR.numeric_code == 978
+assert Languages()["de"].english_name == "German"
+```
 
 ## Versioning
 

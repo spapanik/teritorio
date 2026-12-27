@@ -14,11 +14,12 @@ authors = [
 license = { text = "BSD-3-Clause" }
 
 readme = "docs/README.md"
-description = "A library for country and currency ISO codes"
+description = "A library for country, currency and language ISO codes"
 keywords = [
     "iso",
     "currency",
     "country",
+    "language",
 ]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
