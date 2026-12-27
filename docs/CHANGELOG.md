@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog], and this project adheres to [Calendar
 
 ## [Unreleased]
 
+### Added
+
+- Look up languages by ISO 639-1, 639-2 (bibliographic and terminology) and 639-3 codes.
+
 ## [2025.11.11]
 
 ### Added
